@@ -1,0 +1,8 @@
+# Python 3.10. Install the matching PyTorch and torch-scatter wheels first (README).
+torch==2.2.0
+torch-scatter==2.1.2
+torch-geometric==2.6.1
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.2.3
+matplotlib==3.10.0

@@ -1,0 +1,8 @@
+group,split,samples,shells,frames,demo_samples,demo_passed,min_free_dofs,max_free_dofs,source,bytes,sha256
+seen,seen,650,280,370,100,99,144,858,data_set/cross_typology_data/all_data.pt,572427880,aeffc7c623148a9c1199830b7ab52efabfb0bd0675e462ed3de1f90e699ef417
+iid,iid,500,236,264,100,98,144,858,data_set/iid_data.pt,496255310,2e52e4738201aa712c9e1eaf5f255370eb4ad54e9e7df05aafefbfd6c5b6c66a
+base,base,100,0,100,0,0,384,3630,data_set/frame_variation_data/base_samples.pt,21198318,09fba873aa41e495d4da293b2b920ac615f3b9238165ccb335eb9f17cc1b7f29
+braced,held-out,100,0,100,25,16,192,4380,data_set/frame_variation_data/braced_samples.pt,33442686,1102a7864de79fea6c2aa40e3ba205b243caf9556e7008890d178a186cfcdbe5
+high_rise,held-out,100,0,100,25,25,672,2016,data_set/frame_variation_data/high_rise_samples.pt,21167030,fb190c3dd072a2c61180fbdd362bd3a1134335b9d3365f7febcbd3d57e249386
+irregularity,held-out,100,0,100,25,25,192,5868,data_set/frame_variation_data/irregularity_samples.pt,22732910,559ba6157dac0478b3637fb2e6789f587e65d7e60fa6a7b804234b74f4de6383
+vertical_irregularity,held-out,100,0,100,25,25,120,4380,data_set/frame_variation_data/vertical_irregularity_samples.pt,21462934,854274398fb00a2aeb261acc99c204f78611a2a461f373dbc6ce71ee8f1efac9

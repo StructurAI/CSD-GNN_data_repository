@@ -1,0 +1,3847 @@
+{
+  "source_frame_configs": [
+    {
+      "length": 60.0,
+      "width": 30.0,
+      "n1": 10,
+      "n2": 5
+    },
+    {
+      "length": 42.0,
+      "width": 30.0,
+      "n1": 7,
+      "n2": 5
+    },
+    {
+      "length": 54.0,
+      "width": 30.0,
+      "n1": 9,
+      "n2": 5
+    },
+    {
+      "length": 60.0,
+      "width": 24.0,
+      "n1": 10,
+      "n2": 4
+    },
+    {
+      "length": 42.0,
+      "width": 18.0,
+      "n1": 7,
+      "n2": 3
+    },
+    {
+      "length": 42.0,
+      "width": 42.0,
+      "n1": 7,
+      "n2": 7
+    },
+    {
+      "length": 30.0,
+      "width": 30.0,
+      "n1": 5,
+      "n2": 5
+    },
+    {
+      "length": 54.0,
+      "width": 54.0,
+      "n1": 9,
+      "n2": 9
+    },
+    {
+      "length": 60.0,
+      "width": 60.0,
+      "n1": 10,
+      "n2": 10
+    },
+    {
+      "length": 24.0,
+      "width": 24.0,
+      "n1": 4,
+      "n2": 4
+    },
+    {
+      "length": 30.0,
+      "width": 60.0,
+      "n1": 5,
+      "n2": 10
+    },
+    {
+      "length": 30.0,
+      "width": 42.0,
+      "n1": 5,
+      "n2": 7
+    },
+    {
+      "length": 30.0,
+      "width": 54.0,
+      "n1": 5,
+      "n2": 9
+    },
+    {
+      "length": 24.0,
+      "width": 60.0,
+      "n1": 4,
+      "n2": 10
+    },
+    {
+      "length": 18.0,
+      "width": 42.0,
+      "n1": 3,
+      "n2": 7
+    },
+    {
+      "length": 18.0,
+      "width": 30.0,
+      "n1": 3,
+      "n2": 5
+    },
+    {
+      "length": 18.0,
+      "width": 18.0,
+      "n1": 3,
+      "n2": 3
+    },
+    {
+      "length": 18.0,
+      "width": 60.0,
+      "n1": 3,
+      "n2": 10
+    },
+    {
+      "length": 24.0,
+      "width": 42.0,
+      "n1": 4,
+      "n2": 7
+    },
+    {
+      "length": 24.0,
+      "width": 24.0,
+      "n1": 4,
+      "n2": 4
+    },
+    {
+      "length": 30.0,
+      "width": 30.0,
+      "n1": 5,
+      "n2": 5
+    },
+    {
+      "length": 30.0,
+      "width": 36.0,
+      "n1": 5,
+      "n2": 6
+    },
+    {
+      "length": 36.0,
+      "width": 30.0,
+      "n1": 6,
+      "n2": 5
+    },
+    {
+      "length": 36.0,
+      "width": 36.0,
+      "n1": 6,
+      "n2": 6
+    },
+    {
+      "length": 36.0,
+      "width": 42.0,
+      "n1": 6,
+      "n2": 7
+    }
+  ],
+  "source_high_rise_configs": [
+    {
+      "length": 18.0,
+      "width": 18.0,
+      "n1": 3,
+      "n2": 3
+    },
+    {
+      "length": 18.0,
+      "width": 24.0,
+      "n1": 3,
+      "n2": 4
+    },
+    {
+      "length": 24.0,
+      "width": 18.0,
+      "n1": 4,
+      "n2": 3
+    },
+    {
+      "length": 30.0,
+      "width": 18.0,
+      "n1": 5,
+      "n2": 3
+    },
+    {
+      "length": 18.0,
+      "width": 30.0,
+      "n1": 3,
+      "n2": 5
+    },
+    {
+      "length": 18.0,
+      "width": 36.0,
+      "n1": 3,
+      "n2": 6
+    },
+    {
+      "length": 36.0,
+      "width": 18.0,
+      "n1": 6,
+      "n2": 3
+    },
+    {
+      "length": 24.0,
+      "width": 24.0,
+      "n1": 4,
+      "n2": 4
+    }
+  ],
+  "expanded_base_configs": [
+    {
+      "length": 59.4,
+      "width": 29.4,
+      "n1": 10,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.634791,
+        9.269582,
+        13.904373,
+        18.539164
+      ]
+    },
+    {
+      "length": 41.7,
+      "width": 29.7,
+      "n1": 7,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.625648,
+        9.251296,
+        13.876945
+      ]
+    },
+    {
+      "length": 54.6,
+      "width": 30.3,
+      "n1": 9,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.357209,
+        6.714418,
+        10.071626
+      ]
+    },
+    {
+      "length": 59.7,
+      "width": 23.7,
+      "n1": 10,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.20964,
+        8.419279,
+        12.628919
+      ]
+    },
+    {
+      "length": 42.6,
+      "width": 17.7,
+      "n1": 7,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.588835,
+        9.177671,
+        13.766506,
+        18.355341,
+        22.944177,
+        27.533012
+      ]
+    },
+    {
+      "length": 41.7,
+      "width": 42.3,
+      "n1": 7,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.360678,
+        8.721356,
+        13.082035
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 30.3,
+      "n1": 5,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.912451,
+        7.824902,
+        11.737353,
+        15.649804
+      ]
+    },
+    {
+      "length": 53.7,
+      "width": 54.0,
+      "n1": 9,
+      "n2": 9,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.483978,
+        6.967957,
+        10.451935,
+        13.935914,
+        17.419892,
+        20.903871
+      ]
+    },
+    {
+      "length": 59.4,
+      "width": 60.0,
+      "n1": 10,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.82549,
+        9.65098,
+        14.47647,
+        19.301959,
+        24.127449
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 24.3,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.265211,
+        8.530421,
+        12.795632,
+        17.060842,
+        21.326053,
+        25.591263
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 60.6,
+      "n1": 5,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.827721,
+        7.655442,
+        11.483163,
+        15.310884,
+        19.138605
+      ]
+    },
+    {
+      "length": 30.6,
+      "width": 41.7,
+      "n1": 5,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.568229,
+        9.136459,
+        13.704688
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 54.0,
+      "n1": 5,
+      "n2": 9,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.073399,
+        10.146797,
+        15.220196,
+        20.293595
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 60.3,
+      "n1": 4,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.800352,
+        7.600705,
+        11.401057,
+        15.20141,
+        19.001762
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 42.0,
+      "n1": 3,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.939487,
+        7.878975,
+        11.818462,
+        15.757949,
+        19.697436
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 30.6,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.442961,
+        8.885922,
+        13.328883,
+        17.771844
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 18.3,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.98302,
+        7.96604,
+        11.949059,
+        15.932079
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 59.4,
+      "n1": 3,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.712287,
+        7.424573,
+        11.13686
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 42.3,
+      "n1": 4,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.781934,
+        7.563867,
+        11.345801,
+        15.127734
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 24.0,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.682728,
+        7.365456,
+        11.048183,
+        14.730911,
+        18.413639,
+        22.096367
+      ]
+    },
+    {
+      "length": 30.3,
+      "width": 30.3,
+      "n1": 5,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.557169,
+        7.114338,
+        10.671507,
+        14.228675
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 36.6,
+      "n1": 5,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.270159,
+        8.540318,
+        12.810477,
+        17.080636,
+        21.350796,
+        25.620955
+      ]
+    },
+    {
+      "length": 36.6,
+      "width": 30.3,
+      "n1": 6,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.951594,
+        7.903187,
+        11.854781,
+        15.806374
+      ]
+    },
+    {
+      "length": 36.6,
+      "width": 36.3,
+      "n1": 6,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.463637,
+        6.927274,
+        10.390911
+      ]
+    },
+    {
+      "length": 35.4,
+      "width": 41.7,
+      "n1": 6,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.429403,
+        8.858806,
+        13.288209,
+        17.717612,
+        22.147014,
+        26.576417
+      ]
+    },
+    {
+      "length": 60.6,
+      "width": 29.4,
+      "n1": 10,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.992581,
+        7.985162,
+        11.977743,
+        15.970325,
+        19.962906,
+        23.955487
+      ]
+    },
+    {
+      "length": 42.6,
+      "width": 30.0,
+      "n1": 7,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.047941,
+        10.095882,
+        15.143823
+      ]
+    },
+    {
+      "length": 53.4,
+      "width": 30.6,
+      "n1": 9,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.65158,
+        9.30316,
+        13.95474,
+        18.60632,
+        23.2579
+      ]
+    },
+    {
+      "length": 59.4,
+      "width": 24.0,
+      "n1": 10,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.082577,
+        8.165155,
+        12.247732,
+        16.33031,
+        20.412887,
+        24.495465
+      ]
+    },
+    {
+      "length": 41.4,
+      "width": 18.0,
+      "n1": 7,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.049399,
+        10.098797,
+        15.148196,
+        20.197594
+      ]
+    },
+    {
+      "length": 42.6,
+      "width": 41.4,
+      "n1": 7,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.866933,
+        9.733867,
+        14.6008,
+        19.467734,
+        24.334667
+      ]
+    },
+    {
+      "length": 30.6,
+      "width": 30.6,
+      "n1": 5,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.65804,
+        7.31608,
+        10.97412,
+        14.63216,
+        18.2902
+      ]
+    },
+    {
+      "length": 53.7,
+      "width": 54.6,
+      "n1": 9,
+      "n2": 9,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.0163,
+        10.032599,
+        15.048899
+      ]
+    },
+    {
+      "length": 60.6,
+      "width": 60.0,
+      "n1": 10,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.17949,
+        8.358981,
+        12.538471
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 24.0,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.731014,
+        7.462028,
+        11.193042,
+        14.924057
+      ]
+    },
+    {
+      "length": 30.6,
+      "width": 59.4,
+      "n1": 5,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.454176,
+        6.908352,
+        10.362529,
+        13.816705,
+        17.270881,
+        20.725057
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 42.6,
+      "n1": 5,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.678502,
+        9.357004,
+        14.035506,
+        18.714008
+      ]
+    },
+    {
+      "length": 30.3,
+      "width": 54.6,
+      "n1": 5,
+      "n2": 9,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.597229,
+        7.194457,
+        10.791686,
+        14.388914,
+        17.986143,
+        21.583371
+      ]
+    },
+    {
+      "length": 23.7,
+      "width": 60.6,
+      "n1": 4,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.659477,
+        9.318955,
+        13.978432,
+        18.637909
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 42.3,
+      "n1": 3,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.091269,
+        10.182538,
+        15.273807,
+        20.365075,
+        25.456344
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 30.6,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.112675,
+        8.22535,
+        12.338025,
+        16.4507
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 17.4,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.908554,
+        7.817108,
+        11.725662,
+        15.634216
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 59.7,
+      "n1": 3,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.312944,
+        6.625887,
+        9.938831
+      ]
+    },
+    {
+      "length": 23.7,
+      "width": 41.4,
+      "n1": 4,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.929756,
+        9.859512,
+        14.789268,
+        19.719024,
+        24.64878
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 24.6,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.728408,
+        7.456817,
+        11.185225,
+        14.913633,
+        18.642042,
+        22.37045
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 30.6,
+      "n1": 5,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.538161,
+        7.076323,
+        10.614484,
+        14.152645,
+        17.690807,
+        21.228968
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 36.3,
+      "n1": 5,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.753495,
+        9.506989,
+        14.260484,
+        19.013978
+      ]
+    },
+    {
+      "length": 35.4,
+      "width": 29.4,
+      "n1": 6,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.486169,
+        8.972338,
+        13.458507,
+        17.944676,
+        22.430845
+      ]
+    },
+    {
+      "length": 36.3,
+      "width": 36.3,
+      "n1": 6,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.140644,
+        8.281289,
+        12.421933
+      ]
+    },
+    {
+      "length": 35.4,
+      "width": 41.4,
+      "n1": 6,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.024718,
+        8.049437,
+        12.074155,
+        16.098873,
+        20.123592
+      ]
+    },
+    {
+      "length": 59.4,
+      "width": 29.7,
+      "n1": 10,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.644862,
+        7.289724,
+        10.934586,
+        14.579449,
+        18.224311,
+        21.869173
+      ]
+    },
+    {
+      "length": 41.7,
+      "width": 30.3,
+      "n1": 7,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.630278,
+        7.260557,
+        10.890835,
+        14.521114,
+        18.151392,
+        21.781671
+      ]
+    },
+    {
+      "length": 53.7,
+      "width": 29.4,
+      "n1": 9,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.097635,
+        8.195271,
+        12.292906
+      ]
+    },
+    {
+      "length": 59.4,
+      "width": 24.6,
+      "n1": 10,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.80485,
+        9.609699,
+        14.414549
+      ]
+    },
+    {
+      "length": 41.7,
+      "width": 17.7,
+      "n1": 7,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.031545,
+        8.063091,
+        12.094636,
+        16.126181,
+        20.157727,
+        24.189272
+      ]
+    },
+    {
+      "length": 41.7,
+      "width": 42.3,
+      "n1": 7,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.924397,
+        9.848794,
+        14.773191,
+        19.697589
+      ]
+    },
+    {
+      "length": 30.3,
+      "width": 29.4,
+      "n1": 5,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.073556,
+        10.147112,
+        15.220668,
+        20.294224,
+        25.36778
+      ]
+    },
+    {
+      "length": 54.3,
+      "width": 54.0,
+      "n1": 9,
+      "n2": 9,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.061413,
+        8.122827,
+        12.18424,
+        16.245654,
+        20.307067,
+        24.368481
+      ]
+    },
+    {
+      "length": 59.7,
+      "width": 59.7,
+      "n1": 10,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.834074,
+        7.668148,
+        11.502222
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 24.6,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.409724,
+        6.819447,
+        10.229171,
+        13.638895,
+        17.048618
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 59.4,
+      "n1": 5,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.35152,
+        8.703039,
+        13.054559,
+        17.406079
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 42.6,
+      "n1": 5,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.444201,
+        6.888401,
+        10.332602,
+        13.776803
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 54.6,
+      "n1": 5,
+      "n2": 9,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.42233,
+        6.844659,
+        10.266989,
+        13.689318
+      ]
+    },
+    {
+      "length": 24.3,
+      "width": 59.4,
+      "n1": 4,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.994873,
+        9.989746,
+        14.984619,
+        19.979492
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 42.6,
+      "n1": 3,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.371535,
+        6.74307,
+        10.114605
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 30.6,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.317408,
+        8.634817,
+        12.952225,
+        17.269634,
+        21.587042
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 17.7,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.505507,
+        9.011014,
+        13.51652,
+        18.022027,
+        22.527534
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 60.0,
+      "n1": 3,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.012415,
+        8.024829,
+        12.037244,
+        16.049658,
+        20.062073
+      ]
+    },
+    {
+      "length": 24.3,
+      "width": 42.0,
+      "n1": 4,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.972233,
+        9.944466,
+        14.916699
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 24.3,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.418087,
+        8.836173,
+        13.25426
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 30.6,
+      "n1": 5,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.683678,
+        7.367356,
+        11.051033,
+        14.734711,
+        18.418389
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 36.0,
+      "n1": 5,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.885556,
+        9.771111,
+        14.656667,
+        19.542222
+      ]
+    },
+    {
+      "length": 36.0,
+      "width": 30.0,
+      "n1": 6,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.583944,
+        7.167889,
+        10.751833,
+        14.335777,
+        17.919721
+      ]
+    },
+    {
+      "length": 36.6,
+      "width": 36.6,
+      "n1": 6,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.314082,
+        6.628163,
+        9.942245,
+        13.256326,
+        16.570408
+      ]
+    },
+    {
+      "length": 35.4,
+      "width": 41.7,
+      "n1": 6,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.776039,
+        7.552077,
+        11.328116
+      ]
+    },
+    {
+      "length": 60.6,
+      "width": 29.7,
+      "n1": 10,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.790227,
+        7.580454,
+        11.37068,
+        15.160907
+      ]
+    },
+    {
+      "length": 42.0,
+      "width": 29.7,
+      "n1": 7,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.537495,
+        9.07499,
+        13.612484,
+        18.149979,
+        22.687474
+      ]
+    },
+    {
+      "length": 54.6,
+      "width": 30.3,
+      "n1": 9,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.752018,
+        7.504037,
+        11.256055
+      ]
+    },
+    {
+      "length": 59.4,
+      "width": 24.3,
+      "n1": 10,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.792827,
+        9.585653,
+        14.37848
+      ]
+    },
+    {
+      "length": 41.4,
+      "width": 18.0,
+      "n1": 7,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.688015,
+        9.376029,
+        14.064044,
+        18.752058,
+        23.440073
+      ]
+    },
+    {
+      "length": 41.7,
+      "width": 42.3,
+      "n1": 7,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.293025,
+        8.58605,
+        12.879074,
+        17.172099,
+        21.465124,
+        25.758149
+      ]
+    },
+    {
+      "length": 30.6,
+      "width": 29.4,
+      "n1": 5,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.501373,
+        7.002746,
+        10.504119,
+        14.005492
+      ]
+    },
+    {
+      "length": 54.6,
+      "width": 53.4,
+      "n1": 9,
+      "n2": 9,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.802271,
+        9.604542,
+        14.406813,
+        19.209084
+      ]
+    },
+    {
+      "length": 60.3,
+      "width": 59.7,
+      "n1": 10,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.375292,
+        6.750584,
+        10.125876,
+        13.501168,
+        16.87646
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 24.0,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.678138,
+        7.356276,
+        11.034413,
+        14.712551
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 60.0,
+      "n1": 5,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.704209,
+        9.408418,
+        14.112628,
+        18.816837,
+        23.521046,
+        28.225255
+      ]
+    },
+    {
+      "length": 30.6,
+      "width": 41.7,
+      "n1": 5,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.966375,
+        9.93275,
+        14.899125,
+        19.8655
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 53.7,
+      "n1": 5,
+      "n2": 9,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.886549,
+        9.773098,
+        14.659648
+      ]
+    },
+    {
+      "length": 23.7,
+      "width": 60.0,
+      "n1": 4,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.708296,
+        9.416591,
+        14.124887,
+        18.833183,
+        23.541478,
+        28.249774
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 42.0,
+      "n1": 3,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.586556,
+        7.173112,
+        10.759668
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 29.4,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.845468,
+        9.690936,
+        14.536404,
+        19.381871
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 18.3,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.929385,
+        7.85877,
+        11.788155,
+        15.717541
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 59.4,
+      "n1": 3,
+      "n2": 10,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.48806,
+        8.976119,
+        13.464179,
+        17.952239,
+        22.440299,
+        26.928358
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 42.0,
+      "n1": 4,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.855835,
+        9.711671,
+        14.567506,
+        19.423341,
+        24.279176
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 24.6,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.019421,
+        8.038842,
+        12.058263,
+        16.077684,
+        20.097105
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 29.4,
+      "n1": 5,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.878669,
+        9.757338,
+        14.636007,
+        19.514677,
+        24.393346
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 36.6,
+      "n1": 5,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.032562,
+        10.065124,
+        15.097685,
+        20.130247,
+        25.162809
+      ]
+    },
+    {
+      "length": 35.4,
+      "width": 29.4,
+      "n1": 6,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.373828,
+        8.747657,
+        13.121485,
+        17.495313,
+        21.869141
+      ]
+    },
+    {
+      "length": 36.0,
+      "width": 36.3,
+      "n1": 6,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.391176,
+        8.782352,
+        13.173528
+      ]
+    },
+    {
+      "length": 36.3,
+      "width": 42.6,
+      "n1": 6,
+      "n2": 7,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.642142,
+        7.284284,
+        10.926425
+      ]
+    }
+  ],
+  "expanded_high_rise_configs": [
+    {
+      "length": 18.3,
+      "width": 17.4,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.235857,
+        8.471713,
+        12.70757,
+        16.943427,
+        21.179283,
+        25.41514,
+        29.650996,
+        33.886853,
+        38.12271,
+        42.358566,
+        46.594423
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 24.0,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.076335,
+        8.152671,
+        12.229006,
+        16.305341,
+        20.381677,
+        24.458012,
+        28.534347,
+        32.610683,
+        36.687018,
+        40.763353,
+        44.839689,
+        48.916024
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 18.6,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.865048,
+        7.730096,
+        11.595144,
+        15.460193,
+        19.325241,
+        23.190289,
+        27.055337
+      ]
+    },
+    {
+      "length": 30.0,
+      "width": 18.6,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.856712,
+        7.713425,
+        11.570137,
+        15.42685,
+        19.283562,
+        23.140274,
+        26.996987,
+        30.853699,
+        34.710412,
+        38.567124
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 30.3,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.554975,
+        9.10995,
+        13.664925,
+        18.219901,
+        22.774876,
+        27.329851,
+        31.884826,
+        36.439801,
+        40.994776,
+        45.549751,
+        50.104727
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 35.7,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.056803,
+        8.113607,
+        12.17041,
+        16.227214,
+        20.284017,
+        24.34082,
+        28.397624,
+        32.454427,
+        36.511231,
+        40.568034
+      ]
+    },
+    {
+      "length": 35.7,
+      "width": 18.6,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.324389,
+        8.648779,
+        12.973168,
+        17.297558,
+        21.621947,
+        25.946337,
+        30.270726,
+        34.595116,
+        38.919505,
+        43.243895
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 23.4,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.846975,
+        7.69395,
+        11.540925,
+        15.3879,
+        19.234875,
+        23.081849,
+        26.928824,
+        30.775799
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 18.6,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.391991,
+        8.783982,
+        13.175972,
+        17.567963,
+        21.959954,
+        26.351945,
+        30.743936,
+        35.135927,
+        39.527917
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 24.3,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.095888,
+        8.191775,
+        12.287663,
+        16.383551,
+        20.479438,
+        24.575326,
+        28.671213,
+        32.767101
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 18.3,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.728724,
+        9.457447,
+        14.186171,
+        18.914895,
+        23.643619,
+        28.372342,
+        33.101066,
+        37.82979,
+        42.558513,
+        47.287237,
+        52.015961,
+        56.744685
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 17.4,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.810816,
+        7.621631,
+        11.432447,
+        15.243262,
+        19.054078,
+        22.864893,
+        26.675709,
+        30.486524,
+        34.29734,
+        38.108155,
+        41.918971,
+        45.729786
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 30.0,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.468097,
+        6.936194,
+        10.404291,
+        13.872388,
+        17.340485,
+        20.808582,
+        24.276679,
+        27.744776
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 35.7,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.751813,
+        9.503626,
+        14.25544,
+        19.007253,
+        23.759066,
+        28.510879,
+        33.262692,
+        38.014506
+      ]
+    },
+    {
+      "length": 35.4,
+      "width": 17.4,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.740717,
+        7.481433,
+        11.22215,
+        14.962866,
+        18.703583,
+        22.444299,
+        26.185016,
+        29.925733,
+        33.666449,
+        37.407166
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 23.4,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.119749,
+        8.239498,
+        12.359247,
+        16.478996,
+        20.598746,
+        24.718495,
+        28.838244,
+        32.957993,
+        37.077742,
+        41.197491,
+        45.31724,
+        49.436989
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 17.7,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.593023,
+        9.186045,
+        13.779068,
+        18.372091,
+        22.965113,
+        27.558136,
+        32.151159,
+        36.744181,
+        41.337204,
+        45.930226
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 24.3,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.739172,
+        7.478344,
+        11.217516,
+        14.956688,
+        18.69586,
+        22.435032,
+        26.174204,
+        29.913376,
+        33.652548,
+        37.39172,
+        41.130892,
+        44.870064
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 17.4,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.701157,
+        9.402313,
+        14.10347,
+        18.804627,
+        23.505784,
+        28.20694,
+        32.908097,
+        37.609254
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 18.6,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.13619,
+        8.27238,
+        12.408569,
+        16.544759,
+        20.680949,
+        24.817139,
+        28.953329,
+        33.089518,
+        37.225708,
+        41.361898,
+        45.498088
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 29.4,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.121631,
+        8.243263,
+        12.364894,
+        16.486525,
+        20.608156,
+        24.729788,
+        28.851419,
+        32.97305,
+        37.094682,
+        41.216313
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 36.6,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.371814,
+        8.743628,
+        13.115443,
+        17.487257,
+        21.859071,
+        26.230885,
+        30.602699,
+        34.974513,
+        39.346328,
+        43.718142
+      ]
+    },
+    {
+      "length": 36.6,
+      "width": 18.6,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.068133,
+        8.136267,
+        12.2044,
+        16.272533,
+        20.340667,
+        24.4088,
+        28.476934,
+        32.545067,
+        36.6132,
+        40.681334,
+        44.749467
+      ]
+    },
+    {
+      "length": 24.3,
+      "width": 23.7,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.63858,
+        9.27716,
+        13.915739,
+        18.554319,
+        23.192899,
+        27.831479,
+        32.470059,
+        37.108638,
+        41.747218,
+        46.385798
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 18.0,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.653198,
+        9.306396,
+        13.959595,
+        18.612793,
+        23.265991,
+        27.919189,
+        32.572388,
+        37.225586,
+        41.878784,
+        46.531982,
+        51.18518,
+        55.838379
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 24.6,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.172275,
+        8.344549,
+        12.516824,
+        16.689099,
+        20.861373,
+        25.033648,
+        29.205922,
+        33.378197
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 18.3,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.43947,
+        6.87894,
+        10.31841,
+        13.75788,
+        17.19735,
+        20.63682,
+        24.07629,
+        27.51576,
+        30.95523
+      ]
+    },
+    {
+      "length": 29.7,
+      "width": 18.0,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.904526,
+        7.809051,
+        11.713577,
+        15.618102,
+        19.522628,
+        23.427153,
+        27.331679,
+        31.236205,
+        35.14073,
+        39.045256,
+        42.949781
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 29.7,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.571495,
+        7.14299,
+        10.714486,
+        14.285981,
+        17.857476,
+        21.428971,
+        25.000466,
+        28.571961,
+        32.143457,
+        35.714952
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 35.7,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.415612,
+        6.831224,
+        10.246836,
+        13.662448,
+        17.07806,
+        20.493672,
+        23.909284,
+        27.324895,
+        30.740507,
+        34.156119
+      ]
+    },
+    {
+      "length": 36.0,
+      "width": 18.6,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.138664,
+        8.277327,
+        12.415991,
+        16.554655,
+        20.693319,
+        24.831982,
+        28.970646
+      ]
+    },
+    {
+      "length": 23.7,
+      "width": 24.3,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.001058,
+        8.002117,
+        12.003175,
+        16.004233,
+        20.005291,
+        24.00635,
+        28.007408,
+        32.008466,
+        36.009524,
+        40.010583,
+        44.011641
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 18.6,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.984686,
+        7.969372,
+        11.954058,
+        15.938743,
+        19.923429,
+        23.908115,
+        27.892801
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 24.0,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.656255,
+        9.31251,
+        13.968766,
+        18.625021,
+        23.281276,
+        27.937531,
+        32.593787,
+        37.250042,
+        41.906297,
+        46.562552
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 18.6,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.739763,
+        9.479525,
+        14.219288,
+        18.959051,
+        23.698814,
+        28.438576,
+        33.178339,
+        37.918102
+      ]
+    },
+    {
+      "length": 30.3,
+      "width": 17.7,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.791284,
+        7.582567,
+        11.373851,
+        15.165134,
+        18.956418,
+        22.747701,
+        26.538985,
+        30.330268,
+        34.121552,
+        37.912836
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 30.3,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.905033,
+        7.810066,
+        11.7151,
+        15.620133,
+        19.525166,
+        23.430199,
+        27.335232,
+        31.240265,
+        35.145299,
+        39.050332,
+        42.955365,
+        46.860398
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 35.7,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.81291,
+        9.62582,
+        14.438731,
+        19.251641,
+        24.064551,
+        28.877461,
+        33.690371,
+        38.503282
+      ]
+    },
+    {
+      "length": 36.6,
+      "width": 18.6,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.34854,
+        6.697079,
+        10.045619,
+        13.394158,
+        16.742698,
+        20.091238,
+        23.439777,
+        26.788317,
+        30.136857,
+        33.485396
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 24.6,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.4934,
+        8.986799,
+        13.480199,
+        17.973598,
+        22.466998,
+        26.960397,
+        31.453797
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 17.7,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.860332,
+        9.720665,
+        14.580997,
+        19.44133,
+        24.301662,
+        29.161995,
+        34.022327,
+        38.88266
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 24.0,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.982387,
+        7.964774,
+        11.947161,
+        15.929548,
+        19.911935,
+        23.894322,
+        27.876709,
+        31.859096
+      ]
+    },
+    {
+      "length": 24.3,
+      "width": 18.0,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.907501,
+        7.815002,
+        11.722503,
+        15.630004,
+        19.537505,
+        23.445006,
+        27.352507,
+        31.260008,
+        35.167509,
+        39.07501
+      ]
+    },
+    {
+      "length": 30.0,
+      "width": 18.3,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.754089,
+        7.508178,
+        11.262266,
+        15.016355,
+        18.770444,
+        22.524533,
+        26.278621
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 29.4,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.648244,
+        9.296487,
+        13.944731,
+        18.592975,
+        23.241218,
+        27.889462,
+        32.537706
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 35.7,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.470259,
+        8.940519,
+        13.410778,
+        17.881037,
+        22.351297,
+        26.821556,
+        31.291816,
+        35.762075,
+        40.232334,
+        44.702594,
+        49.172853,
+        53.643112
+      ]
+    },
+    {
+      "length": 35.4,
+      "width": 17.4,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.009301,
+        10.018602,
+        15.027903,
+        20.037204,
+        25.046506,
+        30.055807,
+        35.065108,
+        40.074409
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 24.6,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.574288,
+        7.148576,
+        10.722865,
+        14.297153,
+        17.871441,
+        21.445729,
+        25.020018,
+        28.594306
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 17.4,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.315145,
+        8.63029,
+        12.945436,
+        17.260581,
+        21.575726,
+        25.890871,
+        30.206017,
+        34.521162
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 24.0,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.680417,
+        9.360833,
+        14.04125,
+        18.721666,
+        23.402083,
+        28.082499,
+        32.762916,
+        37.443333
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 18.6,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.034723,
+        10.069445,
+        15.104168,
+        20.13889,
+        25.173613,
+        30.208335,
+        35.243058,
+        40.27778,
+        45.312503,
+        50.347225,
+        55.381948,
+        60.41667
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 17.7,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.036497,
+        10.072995,
+        15.109492,
+        20.14599,
+        25.182487,
+        30.218984,
+        35.255482
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 29.4,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.971997,
+        9.943994,
+        14.915991,
+        19.887988,
+        24.859985,
+        29.831981,
+        34.803978,
+        39.775975,
+        44.747972,
+        49.719969,
+        54.691966
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 36.3,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.994647,
+        9.989294,
+        14.983941,
+        19.978588,
+        24.973235,
+        29.967882,
+        34.96253,
+        39.957177
+      ]
+    },
+    {
+      "length": 35.4,
+      "width": 18.6,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.543106,
+        9.086212,
+        13.629318,
+        18.172424,
+        22.71553,
+        27.258636,
+        31.801742,
+        36.344848,
+        40.887954,
+        45.431059,
+        49.974165,
+        54.517271
+      ]
+    },
+    {
+      "length": 23.7,
+      "width": 23.4,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.554947,
+        9.109895,
+        13.664842,
+        18.21979,
+        22.774737,
+        27.329684,
+        31.884632,
+        36.439579,
+        40.994527
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 17.4,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.733209,
+        9.466418,
+        14.199627,
+        18.932836,
+        23.666045,
+        28.399254,
+        33.132463,
+        37.865672,
+        42.598881,
+        47.33209,
+        52.065299
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 24.0,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.258941,
+        8.517883,
+        12.776824,
+        17.035766,
+        21.294707,
+        25.553649,
+        29.81259,
+        34.071532,
+        38.330473,
+        42.589414,
+        46.848356,
+        51.107297
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 17.4,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.210729,
+        8.421459,
+        12.632188,
+        16.842918,
+        21.053647,
+        25.264377,
+        29.475106,
+        33.685835,
+        37.896565
+      ]
+    },
+    {
+      "length": 29.4,
+      "width": 18.3,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.780196,
+        9.560391,
+        14.340587,
+        19.120783,
+        23.900978,
+        28.681174,
+        33.46137
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 30.0,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.444053,
+        8.888106,
+        13.33216,
+        17.776213,
+        22.220266,
+        26.664319,
+        31.108372,
+        35.552426,
+        39.996479,
+        44.440532
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 36.3,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.617047,
+        7.234093,
+        10.85114,
+        14.468186,
+        18.085233,
+        21.702279,
+        25.319326,
+        28.936372,
+        32.553419,
+        36.170465,
+        39.787512
+      ]
+    },
+    {
+      "length": 36.0,
+      "width": 18.6,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.754759,
+        9.509517,
+        14.264276,
+        19.019034,
+        23.773793,
+        28.528552,
+        33.28331,
+        38.038069,
+        42.792827,
+        47.547586,
+        52.302345
+      ]
+    },
+    {
+      "length": 24.3,
+      "width": 24.3,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.084034,
+        8.168068,
+        12.252102,
+        16.336136,
+        20.42017,
+        24.504205,
+        28.588239,
+        32.672273,
+        36.756307,
+        40.840341,
+        44.924375,
+        49.008409
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 18.0,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.880148,
+        7.760296,
+        11.640445,
+        15.520593,
+        19.400741,
+        23.280889,
+        27.161038,
+        31.041186
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 24.0,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.886936,
+        9.773872,
+        14.660808,
+        19.547745,
+        24.434681,
+        29.321617,
+        34.208553,
+        39.095489
+      ]
+    },
+    {
+      "length": 24.3,
+      "width": 18.6,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.398597,
+        8.797194,
+        13.195791,
+        17.594388,
+        21.992985,
+        26.391582,
+        30.790179,
+        35.188777,
+        39.587374,
+        43.985971
+      ]
+    },
+    {
+      "length": 30.0,
+      "width": 17.4,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.189752,
+        8.379503,
+        12.569255,
+        16.759007,
+        20.948759,
+        25.13851,
+        29.328262,
+        33.518014,
+        37.707765
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 30.3,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.681816,
+        7.363631,
+        11.045447,
+        14.727263,
+        18.409079,
+        22.090894,
+        25.77271,
+        29.454526,
+        33.136342
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 36.0,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.884576,
+        9.769152,
+        14.653728,
+        19.538304,
+        24.42288,
+        29.307456,
+        34.192032,
+        39.076608,
+        43.961184,
+        48.84576,
+        53.730336,
+        58.614912
+      ]
+    },
+    {
+      "length": 36.0,
+      "width": 18.6,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.318272,
+        6.636544,
+        9.954816,
+        13.273088,
+        16.59136,
+        19.909632,
+        23.227904,
+        26.546176
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 23.7,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.596134,
+        9.192269,
+        13.788403,
+        18.384538,
+        22.980672,
+        27.576806,
+        32.172941,
+        36.769075,
+        41.36521,
+        45.961344
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 17.7,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.543097,
+        9.086194,
+        13.62929,
+        18.172387,
+        22.715484,
+        27.258581,
+        31.801678,
+        36.344774,
+        40.887871,
+        45.430968,
+        49.974065,
+        54.517162
+      ]
+    },
+    {
+      "length": 18.3,
+      "width": 24.3,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.727279,
+        9.454558,
+        14.181837,
+        18.909117,
+        23.636396,
+        28.363675,
+        33.090954
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 17.7,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.027922,
+        8.055844,
+        12.083766,
+        16.111688,
+        20.13961,
+        24.167532,
+        28.195454,
+        32.223376
+      ]
+    },
+    {
+      "length": 30.0,
+      "width": 18.6,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.964237,
+        7.928474,
+        11.89271,
+        15.856947,
+        19.821184,
+        23.785421,
+        27.749658,
+        31.713894,
+        35.678131,
+        39.642368,
+        43.606605
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 30.0,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.065907,
+        8.131814,
+        12.197721,
+        16.263627,
+        20.329534,
+        24.395441,
+        28.461348,
+        32.527255,
+        36.593162,
+        40.659069,
+        44.724975,
+        48.790882
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 36.0,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.933259,
+        7.866518,
+        11.799777,
+        15.733036,
+        19.666295,
+        23.599554,
+        27.532813,
+        31.466072,
+        35.399331,
+        39.332589
+      ]
+    },
+    {
+      "length": 36.0,
+      "width": 18.0,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.752527,
+        7.505053,
+        11.25758,
+        15.010106,
+        18.762633,
+        22.51516,
+        26.267686
+      ]
+    },
+    {
+      "length": 23.7,
+      "width": 24.0,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.515199,
+        7.030397,
+        10.545596,
+        14.060794,
+        17.575993,
+        21.091191,
+        24.60639,
+        28.121588,
+        31.636787,
+        35.151985,
+        38.667184
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 17.7,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.689492,
+        7.378985,
+        11.068477,
+        14.757969,
+        18.447462,
+        22.136954,
+        25.826446,
+        29.515939,
+        33.205431,
+        36.894924
+      ]
+    },
+    {
+      "length": 18.0,
+      "width": 24.6,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.057893,
+        10.115785,
+        15.173678,
+        20.231571,
+        25.289463,
+        30.347356,
+        35.405248,
+        40.463141,
+        45.521034,
+        50.578926,
+        55.636819
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 18.0,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.064919,
+        10.129838,
+        15.194757,
+        20.259677,
+        25.324596,
+        30.389515,
+        35.454434,
+        40.519353
+      ]
+    },
+    {
+      "length": 30.0,
+      "width": 17.7,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.949586,
+        7.899172,
+        11.848758,
+        15.798344,
+        19.74793,
+        23.697516,
+        27.647101,
+        31.596687,
+        35.546273
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 30.6,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.527849,
+        7.055699,
+        10.583548,
+        14.111397,
+        17.639247,
+        21.167096,
+        24.694945
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 36.6,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.825846,
+        7.651692,
+        11.477538,
+        15.303384,
+        19.12923,
+        22.955076,
+        26.780922,
+        30.606768
+      ]
+    },
+    {
+      "length": 36.3,
+      "width": 17.4,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.870896,
+        9.741791,
+        14.612687,
+        19.483582,
+        24.354478,
+        29.225373,
+        34.096269,
+        38.967164,
+        43.83806,
+        48.708955,
+        53.579851
+      ]
+    },
+    {
+      "length": 24.0,
+      "width": 24.3,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.161686,
+        8.323371,
+        12.485057,
+        16.646742,
+        20.808428,
+        24.970113,
+        29.131799,
+        33.293485,
+        37.45517
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 17.4,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.754461,
+        7.508922,
+        11.263383,
+        15.017844,
+        18.772306,
+        22.526767,
+        26.281228,
+        30.035689,
+        33.79015,
+        37.544611
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 23.4,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.021273,
+        8.042547,
+        12.06382,
+        16.085094,
+        20.106367,
+        24.12764,
+        28.148914
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 17.4,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.573109,
+        7.146217,
+        10.719326,
+        14.292434,
+        17.865543,
+        21.438652,
+        25.01176,
+        28.584869,
+        32.157978,
+        35.731086,
+        39.304195
+      ]
+    },
+    {
+      "length": 30.0,
+      "width": 17.4,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.089053,
+        10.178105,
+        15.267158,
+        20.35621,
+        25.445263,
+        30.534316,
+        35.623368
+      ]
+    },
+    {
+      "length": 18.6,
+      "width": 30.3,
+      "n1": 3,
+      "n2": 5,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.391372,
+        8.782744,
+        13.174115,
+        17.565487,
+        21.956859,
+        26.348231,
+        30.739602,
+        35.130974,
+        39.522346,
+        43.913718,
+        48.305089
+      ]
+    },
+    {
+      "length": 17.7,
+      "width": 36.6,
+      "n1": 3,
+      "n2": 6,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.98468,
+        7.969361,
+        11.954041,
+        15.938722,
+        19.923402,
+        23.908083,
+        27.892763,
+        31.877444,
+        35.862124,
+        39.846804
+      ]
+    },
+    {
+      "length": 36.0,
+      "width": 18.6,
+      "n1": 6,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        5.082056,
+        10.164113,
+        15.246169,
+        20.328225,
+        25.410281,
+        30.492338,
+        35.574394,
+        40.65645,
+        45.738506
+      ]
+    },
+    {
+      "length": 24.6,
+      "width": 24.6,
+      "n1": 4,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.408415,
+        6.816829,
+        10.225244,
+        13.633658,
+        17.042073,
+        20.450487,
+        23.858902,
+        27.267316,
+        30.675731,
+        34.084145,
+        37.49256,
+        40.900975
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 17.7,
+      "n1": 3,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        4.425927,
+        8.851854,
+        13.277781,
+        17.703708,
+        22.129635,
+        26.555562,
+        30.981489,
+        35.407416,
+        39.833343
+      ]
+    },
+    {
+      "length": 17.4,
+      "width": 23.7,
+      "n1": 3,
+      "n2": 4,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.731757,
+        7.463515,
+        11.195272,
+        14.927029,
+        18.658787,
+        22.390544,
+        26.122301,
+        29.854059,
+        33.585816,
+        37.317573,
+        41.049331
+      ]
+    },
+    {
+      "length": 23.4,
+      "width": 17.7,
+      "n1": 4,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.304816,
+        6.609633,
+        9.914449,
+        13.219265,
+        16.524082,
+        19.828898,
+        23.133714,
+        26.43853,
+        29.743347,
+        33.048163
+      ]
+    },
+    {
+      "length": 30.6,
+      "width": 18.3,
+      "n1": 5,
+      "n2": 3,
+      "boundary_type": "simple",
+      "quadrilateral": false,
+      "corner": false,
+      "frame_heights": [
+        3.824267,
+        7.648533,
+        11.4728,
+        15.297067,
+        19.121334,
+        22.9456,
+        26.769867,
+        30.594134
+      ]
+    }
+  ],
+  "bucket_sizes": {
+    "base_samples": 100,
+    "irregularity_samples": 100,
+    "vertical_irregularity_samples": 100,
+    "high_rise_samples": 100,
+    "braced_samples": 100
+  },
+  "settings": {
+    "samples_per_bucket": 100,
+    "device": "cpu",
+    "seed": 42,
+    "length_width_step": 0.3,
+    "length_width_max_delta": 0.6,
+    "story_height_range": [
+      3.3,
+      5.1
+    ],
+    "story_count_range": [
+      3,
+      6
+    ],
+    "high_rise_story_count_range": [
+      7,
+      12
+    ],
+    "vertical_irregularity_from_base": 50,
+    "vertical_irregularity_from_irregularity": 50,
+    "bucket_names": [
+      "base_samples",
+      "irregularity_samples",
+      "vertical_irregularity_samples",
+      "high_rise_samples",
+      "braced_samples"
+    ],
+    "total_sample_count": 500,
+    "frame_section_assignment_mode": "per_z_plane_random_beam_sections",
+    "frame_column_rule": "square_with_side=max(beam_offset_b,beam_offset_h)",
+    "frame_section_noise_sample_ratio": 0.25,
+    "frame_section_noise_ratio": 0.25,
+    "frame_section_noise_selected_count": 125
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "split": "iid",
+  "dataset": "data/iid.pt",
+  "sample_count": 100,
+  "eligible_count": 98,
+  "settings": {
+    "sampling": {
+      "script": "a_shell_and_frame_sampling_with_gp(rff)_augmentation_with_label.py",
+      "seed": 42,
+      "count": 100,
+      "archive": "cases.zip",
+      "iid_source": "data_set/iid_data.pt",
+      "iid_subset_seed": 2028,
+      "held_out_sources": [
+        "data_set/frame_variation_data/braced_samples.pt",
+        "data_set/frame_variation_data/high_rise_samples.pt",
+        "data_set/frame_variation_data/irregularity_samples.pt",
+        "data_set/frame_variation_data/vertical_irregularity_samples.pt"
+      ]
+    },
+    "datasets": {
+      "seen": "data/seen_data.pt",
+      "iid": "data/iid.pt",
+      "held-out": "data/held-out.pt"
+    },
+    "output_dir": "output_data",
+    "figure_dir": "figures",
+    "dtype": "float64",
+    "device": "auto",
+    "seed": 2028,
+    "cpu_threads": 2,
+    "tolerances": [
+      0.0001,
+      1e-06,
+      1e-08,
+      1e-10,
+      1e-12
+    ],
+    "pcg_timeout_seconds": 1800,
+    "matrix_diagonal_shift": 1e-08,
+    "d_gnn_displacement_scale": 0.0006891664233990014,
+    "gnn_diagonal_floor": 1e-12,
+    "cap_diagonal_input_floor": 1e-12,
+    "ic_pivot_tol": 1e-12,
+    "ic_diagonal_shift_relative": 0.0,
+    "condition_eigenvalue_floor": 1e-30,
+    "sample_filter": "strict_boolean_ic0",
+    "amg": {
+      "coarse_size": 32,
+      "aggregate_size": 6,
+      "max_levels": 8,
+      "pre_smooth_steps": 1,
+      "post_smooth_steps": 1
+    },
+    "methods": {
+      "jacobi": "Jacobi",
+      "gauss_seidel": "Gauss-Seidel",
+      "incomplete_cholesky": "IC(0)",
+      "amg": "Scalar AMG",
+      "hierarchical_gnn": "CSD-GNN",
+      "structural_gnn": "S-GNN",
+      "matrix_adjacency_gnn": "D-GNN"
+    },
+    "models": {
+      "hierarchical_gnn": {
+        "module": "models.csd_gnn",
+        "checkpoint": "../models/csd_gnn.pth",
+        "constructor": "HierarchicalEdgeJacobiGNN",
+        "kwargs": {
+          "structural_node_dim": 4,
+          "structural_edge_dim": 7,
+          "hidden_dim": 128,
+          "num_structural_layers": 1,
+          "num_heads": 4,
+          "dropout": 0.03
+        },
+        "flat_graph_model": false
+      },
+      "structural_gnn": {
+        "module": "models.s_gnn",
+        "checkpoint": "../models/s_gnn.pth",
+        "constructor": "StructuralGraphBaselineGNN",
+        "kwargs": {
+          "structural_node_dim": 4,
+          "structural_edge_dim": 7,
+          "hidden_dim": 128,
+          "num_structural_layers": 1,
+          "num_heads": 4,
+          "dropout": 0.03
+        },
+        "flat_graph_model": false
+      },
+      "matrix_adjacency_gnn": {
+        "module": "models.d_gnn",
+        "checkpoint": "../models/d_gnn.pth",
+        "constructor": "HierarchicalEdgeJacobiGNN",
+        "kwargs": {
+          "node_in_dim": 3,
+          "edge_in_dim": 1,
+          "hidden_dim": 128,
+          "hidden_layers_encoder": 1,
+          "hidden_layers_processor": 1,
+          "hidden_layers_decoder": 1,
+          "num_iterations": 4,
+          "norm_type": "LayerNorm",
+          "use_global": false
+        },
+        "flat_graph_model": true
+      }
+    },
+    "jacobi_diagonal_shift": 1e-12,
+    "gs_diagonal_floor": 1e-12,
+    "model_edge_chunk_size": 131072,
+    "dof_edge_chunk_size": 262144,
+    "dof_dense_memory_fraction": 0.2,
+    "structural_pair_chunk_size": 65536
+  },
+  "timing_protocol": {
+    "clock": "perf_counter",
+    "synchronize_cuda": true,
+    "pcg_sync_interval_iterations": 32,
+    "batch_allocation": "equal_per_forward_input",
+    "wall_clock_run_time_components": [
+      "matrix_preparation_time_s",
+      "graph_preparation_time_s",
+      "setup_or_forward_time_s",
+      "output_staging_time_s",
+      "factor_materialization_time_s",
+      "cg_time_s"
+    ]
+  },
+  "gnn_inference": {
+    "hierarchical_gnn": {
+      "input_samples": 98,
+      "output_factors": 98
+    },
+    "structural_gnn": {
+      "input_samples": 98,
+      "output_factors": 98
+    },
+    "matrix_adjacency_gnn": {
+      "input_samples": 98,
+      "output_factors": 98
+    }
+  },
+  "device": "cuda",
+  "torch_version": "2.2.0+cu118",
+  "dataset_sha256": "cf33bd8e38770871df06c7ea1abd679bd636067a54962ab825ad77d88a5765bb"
+}

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MPStr · Structural graph catalogue</title>
+<style>
+:root{--ink:#172f43;--dim:#516578;--line:#d5dfe5;--teal:#006d69;--bg:#f4f7f8}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.45 'Segoe UI',system-ui,sans-serif}
+main{width:min(1400px,94vw);margin:0 auto;padding:30px 0}
+header,.bar,nav,.legend,.navbuttons{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.bar,.legend{justify-content:space-between}
+h1,h2,p{margin:0}h1{font:normal clamp(26px,3vw,42px)/1.2 Georgia,serif;letter-spacing:-.02em}
+h2{font-size:21px;font-weight:600;overflow-wrap:anywhere}
+small,.dim,.legend{color:var(--dim);font-size:13px}
+.brand{color:var(--teal);font-weight:700;font-size:12px;letter-spacing:.15em;margin-bottom:6px}
+a{color:var(--teal);text-underline-offset:4px;font-weight:600}
+nav{gap:20px}.filters{display:grid;grid-template-columns:1.3fr 1fr .88fr 1.1fr auto;gap:10px;margin:24px 0 16px}
+label{font-size:13px;font-weight:600;color:var(--dim)}
+input,select,button{font:inherit;color:var(--ink);padding:8px 12px;border:1px solid #b6c6d0;border-radius:6px;background:white}
+input,select{display:block;width:100%;font-size:15px;font-weight:400;min-width:0;margin-top:5px;height:42px}
+button{cursor:pointer}button:enabled:hover{background:#e1f1ef;border-color:#30958c}button:disabled{opacity:.38;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #1d8e86}
+#reset{align-self:end;height:42px;font-weight:600}
+.layout{display:grid;grid-template-columns:minmax(320px,33%) 1fr;gap:16px}
+article,aside{min-width:0;background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+article{padding:20px 23px;display:flex;flex-direction:column}
+aside{display:flex;flex-direction:column}
+.bar{padding:13px 16px}.bar b{font-weight:600}
+.results{height:0;flex:auto;overflow-y:auto;border-top:1px solid var(--line);scrollbar-color:#bbcbd4 #f3f7f8}
+.item{border:0;border-bottom:1px solid #e2e9ec;border-radius:0;width:100%;text-align:left;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-variant-numeric:tabular-nums}
+.item[aria-current=true]{background:#e6f4f0;box-shadow:inset 4px 0 var(--teal);color:#005d57}
+.item b{font-weight:600;display:block;overflow-wrap:anywhere}.item small{display:block;white-space:nowrap}
+#mainbar{padding:0}.navbuttons{gap:6px}.navbuttons button{padding:6px 11px}
+#view{height:clamp(310px,43vh,510px);display:block;touch-action:none;cursor:grab;width:100%}
+#view:active{cursor:grabbing}
+.fixed{display:inline-block;width:9px;height:9px;background:#c55216;margin-right:6px}
+.legend{padding-bottom:14px}.stats{border-block:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stats b{display:block;font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.code{overflow-wrap:anywhere;font:13px/1.7 Consolas,monospace}
+.bottom{display:grid;gap:5px;margin-top:12px}.bottom label{display:inline-block;min-width:115px}
+#empty{display:none;text-align:center;padding:75px 10px}
+@media (max-width:900px){.filters{grid-template-columns:1fr 1fr}.layout{grid-template-columns:1fr}article{grid-row:1}.results{height:260px}main{padding:16px 0}#reset{height:36px}article{padding:15px}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><div><p class="brand">MPStr &nbsp; / &nbsp; FINITE ELEMENT DATA</p><h1>Structural graph catalogue</h1></div>
+<nav><a href="catalog/samples.csv" download>Sample index ↓</a><a href="catalog/sources.csv" download>Source files ↓</a><a href="README.md">Readme</a></nav></header>
+<div class="filters">
+<label>Sample ID<input type="search" id="search" placeholder="e.g. seen-0028" spellcheck="false"></label>
+<label>Dataset or group<select id="group"><option value="">All groups</option></select></label>
+<label>Structure<select id="family"><option value="">All structures</option><option>Shell</option><option>Frame</option></select></label>
+<label>Reference subset<select id="demo"><option value="">All records</option><option value="any">In submission</option><option value="passed">Passed IC(0)</option><option value="failed">Failed IC(0)</option><option value="other">Outside submission</option></select></label>
+<button id="reset">Reset filters</button>
+</div>
+<div class="layout">
+<aside><div class="bar"><b id="count" aria-live="polite"></b><small>Free DOFs</small></div>
+<div class="results" id="list"></div></aside>
+<article>
+<div id="empty">No matching records. Adjust the filters to continue.</div>
+<div id="detail">
+<div class="bar" id="mainbar"><div><h2 id="title"></h2><p id="classification" class="dim"></p></div>
+<div class="navbuttons"><button id="prev" aria-label="Previous record">←</button><button id="next" aria-label="Next record">→</button><button id="home">Reset view</button></div></div>
+<canvas id="view" aria-label="Undeformed graph geometry"></canvas>
+<div class="legend"><span><i class="fixed"></i>Fixed node</span><span>Undeformed geometry · Drag to rotate</span></div>
+<div class="stats"><div><small>Nodes</small><b id="nodes"></b></div><div><small>Edges</small><b id="edges"></b></div><div><small>Fixed nodes</small><b id="fixed_nodes"></b></div><div><small>Free DOFs</small><b id="free_dofs"></b></div></div>
+<div class="bottom">
+<div><label>Source</label><span class="code" id="path"></span></div>
+<div><label>Labels</label><span id="labels"></span></div>
+<div><label>Submission</label><span id="ref"></span></div>
+</div></div>
+</article></div></main>
+<script src="catalog/geometry.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), txt=(id,value)=>$(id).textContent=value;
+const names={seen:"Cross-typology data",iid:"IID",frame_variation_data:"Frame variation data",base:"Base",braced:"Braced",high_rise:"High-rise",irregularity:"Irregularity",vertical_irregularity:"Vertical irregularity"};
+const isFrameVariation = g => g.split === "base" || g.split === "held-out";
+const frameOptions = document.createElement("optgroup");
+frameOptions.label = "Frame variation groups";
+for(const [k,v] of Object.entries(names)){
+  const parent = ["seen","iid","frame_variation_data"].includes(k) ? $("group") : frameOptions;
+  parent.append(new Option(v,k));
+}
+$("group").append(frameOptions);
+let rows=[],i=0,yaw,pitch,drag;
+const canvas=$('view'),ctx=canvas.getContext("2d");
+function resetView(){yaw=-.63;pitch=.47;draw()}
+function draw(){
+  const g=rows[i]; if(!g) return;
+  const w=canvas.clientWidth,h=canvas.clientHeight,s=devicePixelRatio||1;
+  if(!w||!h)return;
+  canvas.width=w*s;canvas.height=h*s;ctx.scale(s,s);
+  const ax=Math.cos(yaw),ay=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
+  const points=[],xx=[],yy=[];
+  for(let k=0;k<g.xyz.length;k+=3){
+    const x=g.xyz[k],y=g.xyz[k+1],z=g.xyz[k+2];
+    xx.push(ax*x-ay*y);yy.push(-sp*(ay*x+ax*y)-cp*z);
+  }
+  const l=Math.min(...xx),r=Math.max(...xx),t=Math.min(...yy),b=Math.max(...yy);
+  const scale=.88*Math.min(w/(r-l||1),h/(b-t||1));
+  for(let k=0;k<xx.length;k++)points.push([w/2+(xx[k]-(l+r)/2)*scale,h/2+(yy[k]-(t+b)/2)*scale]);
+  ctx.strokeStyle='#275474';ctx.lineJoin='round';ctx.lineWidth=g.edges>550?1.05:1.65;
+  ctx.beginPath();
+  for(let k=0;k<g.ij.length;k+=2){
+    ctx.moveTo(...points[g.ij[k]]);ctx.lineTo(...points[g.ij[k+1]]);
+  }
+  ctx.stroke();ctx.fillStyle='#153c57';
+  for(const [x,y] of points){ctx.beginPath();ctx.arc(x,y,g.nodes>190?1.3:2.15,0,Math.PI*2);ctx.fill()}
+  ctx.fillStyle='#c55216';
+  for(const k of g.fixed){const [x,y]=points[k];ctx.fillRect(x-2.8,y-2.8,5.6,5.6)}
+}
+function selectRow(j,scroll=true){
+  if(!rows[j])return;
+  const list=$('list'),old=list.querySelector('[aria-current=true]');
+  if(old)old.removeAttribute('aria-current');
+  const button=list.children[j];button.setAttribute('aria-current','true');
+  if(scroll){
+    const d=button.getBoundingClientRect(), box=list.getBoundingClientRect();
+    if(d.top<box.top)list.scrollTop+=d.top-box.top;
+    if(d.bottom>box.bottom)list.scrollTop+=d.bottom-box.bottom;
+  }
+  i=j;
+  const g=rows[i];
+  $('prev').disabled=i===0;$('next').disabled=i===rows.length-1;
+  txt('title',g.id);txt('classification',(isFrameVariation(g)?'Frame variation data \u00b7 ':'')+names[g.group]+' · '+g.family);
+  for(const key of ['nodes','edges','fixed_nodes','free_dofs'])txt(key,g[key].toLocaleString('en-US'));
+  txt('path',g.source+' ['+g.source_index+']');
+  txt('labels',g.label_dtype+' · '+(g.displacement_layout==='free'?'Free nodes':'All nodes')+' · '+g.factor_nnz.toLocaleString('en-US')+' factor entries');
+  txt('ref',g.demo_split?g.demo_split+' #'+g.demo_sample_id+' · IC(0) '+g.demo_ic0_status:'Outside the reference subset');
+  draw();
+}
+function filter(){
+  const search=$('search').value.trim().toLowerCase(),group=$('group').value,fam=$('family').value,demo=$('demo').value;
+  rows=samples.filter(g=>(!group||g.group===group||(group==='frame_variation_data'&&isFrameVariation(g)))&&(!fam||g.family===fam)&&g.id.includes(search)&&
+    (!demo||(demo==='any'?!!g.demo_split:demo==='other'?!g.demo_split:g.demo_ic0_status===demo)));
+  txt('count',rows.length.toLocaleString('en-US')+' of '+samples.length.toLocaleString('en-US')+' records');
+  $('empty').style.display=rows.length?'none':'block';$('detail').hidden=!rows.length;
+  const list=$('list'),items=document.createDocumentFragment();
+  rows.forEach((g,k)=>{
+    const btn=document.createElement('button');btn.className='item';
+    const col=document.createElement('span'),name=document.createElement('b'),meta=document.createElement('small'),num=document.createElement('span');
+    name.textContent=g.id;meta.textContent=g.family+(g.demo_split?' · '+g.demo_split+' #'+g.demo_sample_id:'');
+    col.append(name,meta);num.textContent=g.free_dofs.toLocaleString('en-US');btn.append(col,num);
+    btn.onclick=()=>selectRow(k);items.append(btn);
+  });
+  list.replaceChildren(items);list.scrollTop=0;selectRow(0,false);
+}
+$('prev').onclick=()=>selectRow(i-1);$('next').onclick=()=>selectRow(i+1);$('home').onclick=resetView;
+const inputs=['search','group','family','demo'];
+for(const key of inputs)$(key).addEventListener('input',filter);
+$('reset').onclick=()=>{for(const key of inputs)$(key).value='';filter();resetView()};
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,pitch]};
+canvas.onpointermove=e=>{if(!drag)return;yaw=drag[2]+(e.clientX-drag[0])*.009;
+  pitch=Math.max(-Math.PI/2,Math.min(Math.PI/2,drag[3]+(e.clientY-drag[1])*.009));draw()};
+canvas.onlostpointercapture=()=>{drag=null};
+window.addEventListener('resize',draw);
+resetView();filter();
+</script>
+</body>
+</html>

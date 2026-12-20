@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frame experiment plot settings, version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "rc_params", "series_styles", "figure_size_inches", "legend", "overlays"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "version": {"const": 1},
+    "rc_params": {
+      "description": "Native Matplotlib rcParams. Matplotlib validates supported names and values on load.",
+      "type": "object"
+    },
+    "series_styles": {
+      "type": "object",
+      "required": ["black", "grey", "brown", "blue", "red"],
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false, "required": ["color", "marker"],
+        "properties": {
+          "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"},
+          "marker": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "figure_size_inches": {
+      "type": "object", "additionalProperties": {"$ref": "#/$defs/size"},
+      "required": ["single", "pair", "triptych", "grid"]
+    },
+    "legend": {
+      "type": "object", "additionalProperties": false, "required": ["location", "max_columns"],
+      "properties": {
+        "location": {"enum": ["outside lower center", "outside upper center"]},
+        "max_columns": {"type": "integer", "minimum": 1}
+      }
+    },
+    "overlays": {
+      "type": "object", "additionalProperties": false,
+      "required": ["band_alpha", "seed_alpha", "secondary_linewidth_pt"],
+      "properties": {
+        "band_alpha": {"$ref": "#/$defs/opacity"},
+        "seed_alpha": {"$ref": "#/$defs/opacity"},
+        "secondary_linewidth_pt": {"type": "number", "exclusiveMinimum": 0},
+        "peak_fontsize_pt": {"type": "number", "exclusiveMinimum": 0}
+      }
+    }
+  },
+  "$defs": {
+    "size": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "exclusiveMinimum": 0}},
+    "opacity": {"type": "number", "minimum": 0, "maximum": 1}
+  }
+}

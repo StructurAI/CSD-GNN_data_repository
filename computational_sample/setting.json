@@ -1,0 +1,107 @@
+{
+  "sampling": {
+    "seen_source": "data_set/cross_typology_data/all_data.pt",
+    "seed": 42,
+    "count": 100,
+    "archive": "cases.zip",
+    "iid_source": "data_set/iid_data.pt",
+    "iid_subset_seed": 2028,
+    "held_out_sources": [
+      "data_set/frame_variation_data/braced_samples.pt",
+      "data_set/frame_variation_data/high_rise_samples.pt",
+      "data_set/frame_variation_data/irregularity_samples.pt",
+      "data_set/frame_variation_data/vertical_irregularity_samples.pt"
+    ]
+  },
+  "datasets": {
+    "seen": "data/seen_data.pt",
+    "iid": "data/iid.pt",
+    "held-out": "data/held-out.pt"
+  },
+  "output_dir": "output_data",
+  "figure_dir": "figures",
+  "dtype": "float64",
+  "device": "auto",
+  "seed": 2028,
+  "cpu_threads": 2,
+  "tolerances": [
+    0.0001,
+    1e-06,
+    1e-08,
+    1e-10,
+    1e-12
+  ],
+  "pcg_timeout_seconds": 1800,
+  "matrix_diagonal_shift": 1e-08,
+  "d_gnn_displacement_scale": 0.0006891664233990014,
+  "gnn_diagonal_floor": 1e-12,
+  "cap_diagonal_input_floor": 1e-12,
+  "ic_pivot_tol": 1e-12,
+  "ic_diagonal_shift_relative": 0.0,
+  "condition_eigenvalue_floor": 1e-30,
+  "sample_filter": "strict_boolean_ic0",
+  "amg": {
+    "coarse_size": 32,
+    "aggregate_size": 6,
+    "max_levels": 8,
+    "pre_smooth_steps": 1,
+    "post_smooth_steps": 1
+  },
+  "methods": {
+    "jacobi": "Jacobi",
+    "gauss_seidel": "Gauss-Seidel",
+    "incomplete_cholesky": "IC(0)",
+    "amg": "Scalar AMG",
+    "hierarchical_gnn": "CSD-GNN",
+    "structural_gnn": "S-GNN",
+    "matrix_adjacency_gnn": "D-GNN"
+  },
+  "models": {
+    "hierarchical_gnn": {
+      "module": "models.csd_gnn",
+      "checkpoint": "../models/csd_gnn.pth",
+      "constructor": "CSDGNN",
+      "kwargs": {
+        "structural_node_dim": 4,
+        "structural_edge_dim": 7,
+        "hidden_dim": 128,
+        "num_structural_layers": 1,
+        "num_heads": 4,
+        "dropout": 0.03
+      },
+      "flat_graph_model": false
+    },
+    "structural_gnn": {
+      "module": "models.s_gnn",
+      "checkpoint": "../models/s_gnn.pth",
+      "constructor": "SGNN",
+      "kwargs": {
+        "structural_node_dim": 4,
+        "structural_edge_dim": 7,
+        "hidden_dim": 128,
+        "num_structural_layers": 1,
+        "num_heads": 4
+      },
+      "flat_graph_model": false
+    },
+    "matrix_adjacency_gnn": {
+      "module": "models.d_gnn",
+      "checkpoint": "../models/d_gnn.pth",
+      "constructor": "DGNN",
+      "kwargs": {
+        "node_in_dim": 3,
+        "edge_in_dim": 1,
+        "hidden_dim": 128,
+        "num_iterations": 4,
+        "use_global": false
+      },
+      "flat_graph_model": true
+    }
+  },
+  "jacobi_diagonal_shift": 1e-12,
+  "gs_diagonal_floor": 1e-12,
+  "model_edge_chunk_size": 131072,
+  "dof_edge_chunk_size": 262144,
+  "dof_dense_memory_fraction": 0.2,
+  "structural_pair_chunk_size": 65536
+}

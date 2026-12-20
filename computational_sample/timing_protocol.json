@@ -1,0 +1,20 @@
+{
+  "clock": "perf_counter",
+  "synchronize_cuda": true,
+  "gpu_clock_mhz": null,
+  "gpu_monitor_interval_s": 1.0,
+  "gpu_warmup_seconds": 3.0,
+  "warmup_cases": 2,
+  "warmup_pcg_iterations": 32,
+  "rotate_method_order": true,
+  "pcg_sync_interval_iterations": 32,
+  "batch_allocation": "equal_per_forward_input",
+  "wall_clock_run_time_components": [
+    "matrix_preparation_time_s",
+    "graph_preparation_time_s",
+    "setup_or_forward_time_s",
+    "output_staging_time_s",
+    "factor_materialization_time_s",
+    "cg_time_s"
+  ]
+}
